@@ -20,9 +20,14 @@ Example custom input: `Nov 3 2026. Sample GaN-117. Ran PECVD SiN deposition, 300
 | Reading photos of handwritten notes (OCR / vision model) | Planned |
 | Saving records between sessions; linking related runs | Planned |
 
-## Milestone documents
+## Final project documents (Dec 3, 2026)
+The submitted prototype is the checkpoint version from the Prototype Revision milestone, unchanged for the final.
+- **[Final PRD](prd-final.md):** problem and user, central user journey, feature status, AI role, implementation overview, evidence and decisions, limitations and next priorities
+- **[Implementation and Ethics Write-Up](implementation-ethics.md):** product judgment, building with AI, two risks, safeguards and limits, entrepreneurial learning
+- **[AI-Use Disclosure](ai-use-disclosure.md)** (with an update for the final project)
+
+## Checkpoint evidence (Prototype Revision milestone)
 - **[Prototype Revision](revision.md):** priority improvements, response to feedback, five test cases, before/after comparison, interpretation, risk response, limitations, next priorities
-- **[AI-Use Disclosure (draft)](ai-use-disclosure.md)**
 - **Test evidence:** [`tests/run_test_cases.py`](tests/run_test_cases.py) and its raw output in [`tests/test_output.txt`](tests/test_output.txt)
 
 ## Code
