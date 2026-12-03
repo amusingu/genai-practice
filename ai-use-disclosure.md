@@ -34,3 +34,10 @@
 | **Inputs** | Pasted notes; TXT/CSV instrument exports. Photos are planned |
 | **Outputs** | Date, sample ID, equipment, settings, observations, follow-ups, linked files, a summary, and the source text for each value |
 | **Current status** | **Simulated.** A rule-based stand-in (`extractor.py`) replaces the model. Review, editing, and saving are implemented. OCR and vision-model extraction are planned |
+
+## Update for the final project (Dec 3, 2026)
+The prototype, code, and tests are unchanged from the checkpoint, so everything above still describes them accurately. For the final project I also used **Claude (Anthropic)**:
+- **What it did:** read the final project brief and my existing checkpoint documents (`revision.md`, this disclosure, the README, and the raw test output). It then drafted `prd-final.md` and `implementation-ethics.md` from that material, drafted my one-minute pitch and the text for my slide, and, at my request, committed the two documents and these README and disclosure updates to the repository.
+- **Representative prompt:** "Start on drafting [the final PRD and the implementation and ethics write-up], and write the pitch."
+- **What I did with it:** I checked the drafts against my checkpoint evidence and edited the wording so the write-up reflects my own decisions and experience. The decisions described in the write-up (narrowing the scope, leaving out the screenshot files, reporting the Challenge case as Partial) are ones I made during the project.
+- **Verification:** every feature, button label, and test result named in the two new documents was checked against `app.py`, `revision.md`, and `tests/test_output.txt`. No new tests were run for the final.
